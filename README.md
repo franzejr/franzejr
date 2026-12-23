@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-Software Engineer with 10+ years of experience building robust web applications, distributed systems, and cross-platform mobile solutions. Expertise in:
+Software Engineer with 12+ years of experience building robust web applications, distributed systems, and cross-platform mobile solutions. Expertise in:
 
 - **Web Development:** Ruby, JavaScript, Python, Elixir
 - **Mobile Development:** React Native, Android, Flutter
